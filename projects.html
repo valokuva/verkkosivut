@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML/CSS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="header-content">
+            <div id="branding">
+                <h1><img src="https://media1.tenor.com/m/cb9L14uH-YAAAAAd/cool-fun.gif"
+                        alt="Brand Logo">Verkko<span class="highlight">Sivu</span></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html" class="highlight">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="newsletter">
+        <div class="container">
+            <h2>Tilaa uutiskirjeemme</h2>
+            <form>
+                <input type="email" placeholder="Syötä sähköpostiosoitteesi">
+                <button>Tilaa</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="main">
+        <article id="main-col">
+            <h1>Projects</h1>
+            <ul id="projects">
+                <li>
+                    <h3>Ohjelmointi</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut laoreet consectetur,
+                        nisl nunc.</p>
+                        <p>Valmistelussa</p>
+                </li>
+                <li>
+                    <h3>Linux</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut laoreet consectetur,
+                        nisl nunc.</p>
+                        <p>Valmistelussa</p>
+                </li>
+                <li>
+                    <h3>Windows</h3>
+                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed euismod, nunc ut laoreet consectetur,
+                        nisl nunc.</p>
+                        <p>Valmistelussa</p>
+                </li>
+            </ul>
+        </article>
+        <aside id="sidebar">
+            <div class="dark">
+                <h3>send message</h3>
+                <form class="message">
+                    <div>
+                        <label for="name">Name</label><br>
+                        <input type="text" placeholder="Name">
+                    </div>
+                    <div>
+                        <label for="email">Email</label><br>
+                        <input type="email" id="email" placeholder="Email">
+                    </div>
+                    <div>
+                        <label>Nimi</label><br>
+                        <textarea rows=3 placeholder="Viesti"></textarea>
+                    </div>
+                    <button type="submit">Send</button>
+                </form>
+            </div>
+        </aside>
+    </section>
+
+    <footer>
+        <p> 2023 VerkkoSivu. Kaikki oikeudet pidätetään. &copy; </p>
+    </footer>
+
+
+
+
+
+</body>
+
+</html>
